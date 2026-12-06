@@ -1415,13 +1415,15 @@ def render_stats(data: dict) -> str:
                             "color": CHART[2]})
     positive_stars = [r for r in data["stars_by_repo"] if r["stars"] > 0]
     star_rows = []
-    for i, r in enumerate(data["stars_by_repo"][:2]):
+    for i, r in enumerate(positive_stars[:2]):
         star_rows.append({"name": r["name"], "label": r["name"], "value": r["stars"],
                           "pct": (r["stars"] / max(1, tiles["stars"]) * 100), "color": CHART[i]})
-    if len(positive_stars) < 2:
-        star_rows = [{"name": r["name"], "label": r["name"], "value": r["stars"],
-                      "pct": (r["stars"] / max(1, tiles["stars"]) * 100), "color": CHART[i]}
-                     for i, r in enumerate(positive_stars)]
+    other_stars = sum(r["stars"] for r in positive_stars[2:])
+    if other_stars:
+        star_rows.append({"name": "Other",
+                          "label": f"Other ({len(positive_stars) - 2} repos)",
+                          "value": other_stars,
+                          "pct": other_stars / max(1, tiles["stars"]) * 100, "color": CHART[2]})
     total_bytes = sum(r["bytes"] for r in langrows)
 
     body = f"""<g clip-path="url(#cardclip)">

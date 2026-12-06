@@ -247,10 +247,16 @@ def verify_data(roots: dict[str, ET.Element], data: dict) -> None:
     if donuts.get("languages") is not None:
         got = donuts["languages"].get("data-slices", "").split("|")
         check(got == want, f"stats: language slices {got} != {want}")
-    star_want = [f"{r['name']}:{r['stars']}" for r in data["stars_by_repo"] if r["stars"] > 0][:2]
+    star_pos = [r for r in data["stars_by_repo"] if r["stars"] > 0]
+    star_other = sum(r["stars"] for r in star_pos[2:])
+    star_want = [f"{r['name']}:{r['stars']}" for r in star_pos[:2]]
+    if star_other:
+        star_want.append(f"Other:{star_other}")
     if donuts.get("stars") is not None:
         got = donuts["stars"].get("data-slices", "").split("|")
         check(got == star_want, f"stats: star slices {got} != {star_want}")
+        check(sum(int(x.split(":")[1]) for x in got) == data["tiles"]["stars"],
+              "stats: star slices do not add up to the STARS tile")
 
     # No unwrapped external-looking URLs in the SVGs (README badges are separate).
     for name, root in roots.items():
