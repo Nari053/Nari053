@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="34" viewBox="0 0 1000 34" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">Divider</title>
+<desc id="svgdesc">A soft glowing divider made of light dots.</desc>
+<defs>
+  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset=".2" stop-color="#22d3ee" stop-opacity=".65"/>
+    <stop offset=".5" stop-color="#3b82f6" stop-opacity=".85"/>
+    <stop offset=".8" stop-color="#22d3ee" stop-opacity=".65"/>
+    <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="divGlow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur6"><feGaussianBlur stdDeviation="3"/></filter>
+  <style>
+  .runner{animation:travel 8s linear infinite}
+  @keyframes travel{0%{transform:translateX(0);opacity:0}8%{opacity:1}92%{opacity:1}100%{transform:translateX(860px);opacity:0}}
+  .pulse{animation:pulse 4.5s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+</defs>
+<rect x="0" y="0" width="1000" height="34" rx="17" fill="#030c18"/>
+<rect x="38" y="16" width="924" height="1.4" fill="url(#lineGrad)"/>
+<ellipse cx="500" cy="17" rx="70" ry="10" fill="url(#divGlow)" filter="url(#blur6)" class="pulse"/>
+<g class="runner"><circle cx="70" cy="16.7" r="2.2" fill="#a5f3fc"/><circle cx="80" cy="16.7" r="1" fill="#22d3ee" opacity=".5"/></g>
+<g class="runner" style="animation-delay:-3.1s"><circle cx="120" cy="16.7" r="1.7" fill="#67e8f9"/></g>
+<g class="runner" style="animation-delay:-5.7s"><circle cx="60" cy="16.7" r="1.2" fill="#93c5fd"/></g>
+<circle cx="500" cy="16.7" r="2.4" fill="#67e8f9" opacity=".85"/>
+<circle cx="500" cy="16.7" r="6" fill="none" stroke="#22d3ee" stroke-opacity=".35"/>
+<circle cx="42" cy="16.7" r="1.2" fill="#22d3ee" opacity=".6"/>
+<circle cx="958" cy="16.7" r="1.2" fill="#3b82f6" opacity=".6"/>
+</svg>

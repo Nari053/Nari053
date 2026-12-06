@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+screenshots/
+tests/
+data/models/
+data/intro_dots.json
+data/portrait.json

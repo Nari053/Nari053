@@ -1,0 +1,60 @@
+name: Refresh animated profile
+
+on:
+  schedule:
+    # Daily, after the GitHub contribution calendar has settled.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - build.py
+      - me.jpg
+      - requirements.txt
+      - .github/workflows/build.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install image and API dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgl1 libglib2.0-0
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Regenerate the portrait, SVGs, stats and README
+        run: python build.py
+        env:
+          # Gives the build the higher GraphQL contribution limit and avoids
+          # the public REST rate limit.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit refreshed artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/github.json
+          if git diff --cached --quiet; then
+            echo "Profile is already up to date."
+          else
+            git commit -m "chore: refresh animated profile [skip ci]"
+            git push
+          fi

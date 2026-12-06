@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="svgtitle svgdesc">
+<title id="svgtitle">Narendra Kotti — GitHub statistics</title>
+<desc id="svgdesc">Five real stat tiles, 30-day contribution and fork line charts, and language and star donuts.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#02060f"/><stop offset=".52" stop-color="#041224"/>
+    <stop offset="1" stop-color="#031a2b"/>
+  </linearGradient>
+  <radialGradient id="aurBlue" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#2563eb" stop-opacity=".62"/>
+    <stop offset=".55" stop-color="#1d4ed8" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="aurCyan" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity=".5"/>
+    <stop offset=".55" stop-color="#0e7490" stop-opacity=".16"/>
+    <stop offset="1" stop-color="#0e7490" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="aurIce" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#a5f3fc" stop-opacity=".34"/>
+    <stop offset="1" stop-color="#a5f3fc" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".58" stop-color="#d8f8ff"/>
+    <stop offset="1" stop-color="#67e8f9"/>
+  </linearGradient>
+  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset=".2" stop-color="#22d3ee" stop-opacity=".9"/>
+    <stop offset=".8" stop-color="#3b82f6" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="fade" cx=".5" cy=".45" r=".72">
+    <stop offset="0" stop-color="#fff"/><stop offset=".72" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur30" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="30"/></filter>
+  <filter id="blur14" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="blur6" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="3.2"/></filter>
+  <filter id="tglow" x="-25%" y="-40%" width="150%" height="180%">
+    <feGaussianBlur stdDeviation="4.2" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1.1" cy="1.1" r="1" fill="#7dd3fc" opacity=".17"/>
+  </pattern>
+  <mask id="gridmask" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="680">
+    <rect x="0" y="0" width="1000" height="680" fill="url(#fade)"/>
+  </mask>
+  <clipPath id="cardclip"><rect x="0" y="0" width="1000" height="680" rx="26"/></clipPath>
+  <style>
+@keyframes driftA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(46px,26px) scale(1.16)}}
+@keyframes driftB{0%,100%{transform:translate(0,0) scale(1.08)}50%{transform:translate(-52px,-22px) scale(.94)}}
+@keyframes driftC{0%,100%{transform:translate(0,0) scale(.96)}50%{transform:translate(28px,-30px) scale(1.12)}}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-13px)}}
+@keyframes twinkle{0%,100%{opacity:.12}50%{opacity:.85}}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+.aur{transform-box:fill-box;transform-origin:center;animation:driftA 19s ease-in-out infinite}
+.aurB{animation-name:driftB;animation-duration:24s}
+.aurC{animation-name:driftC;animation-duration:16s}
+.bk{transform-box:fill-box;transform-origin:center;animation:float 9s ease-in-out infinite;animation-duration:var(--fd,9s)}
+.tw{animation:twinkle 4.6s ease-in-out infinite;animation-duration:var(--td,4.6s);animation-delay:var(--to,0s)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+  <g id="stars"><circle class="tw" cx="914.7" cy="634.3" r="1.54" fill="#dff8ff" style="--td:3.56s;--to:-3.55s" opacity=".2"/><circle class="tw" cx="425.6" cy="359.7" r="0.74" fill="#dff8ff" style="--td:4.03s;--to:-2.67s" opacity=".2"/><circle class="tw" cx="227.7" cy="310.5" r="0.63" fill="#dff8ff" style="--td:3.57s;--to:-4.26s" opacity=".2"/><circle class="tw" cx="423.1" cy="348.3" r="1.37" fill="#dff8ff" style="--td:4.74s;--to:-0.35s" opacity=".2"/><circle class="tw" cx="776.3" cy="398.5" r="1.29" fill="#dff8ff" style="--td:5.87s;--to:-5.82s" opacity=".2"/><circle class="tw" cx="366.1" cy="510.4" r="0.99" fill="#dff8ff" style="--td:5.66s;--to:-3.96s" opacity=".2"/><circle class="tw" cx="318.8" cy="68.2" r="1.1" fill="#dff8ff" style="--td:6.29s;--to:-3.54s" opacity=".2"/><circle class="tw" cx="448.7" cy="433.4" r="0.79" fill="#dff8ff" style="--td:3.97s;--to:-1.94s" opacity=".2"/><circle class="tw" cx="808.3" cy="140.3" r="0.72" fill="#dff8ff" style="--td:3.62s;--to:-0.23s" opacity=".2"/><circle class="tw" cx="281.0" cy="387.8" r="1.46" fill="#dff8ff" style="--td:4.62s;--to:-2.22s" opacity=".2"/><circle class="tw" cx="293.6" cy="211.9" r="1.42" fill="#dff8ff" style="--td:5.56s;--to:-1.55s" opacity=".2"/><circle class="tw" cx="116.6" cy="526.2" r="1.34" fill="#dff8ff" style="--td:6.76s;--to:-1.43s" opacity=".2"/><circle class="tw" cx="544.4" cy="614.7" r="1.22" fill="#dff8ff" style="--td:7.27s;--to:-1.00s" opacity=".2"/><circle class="tw" cx="963.6" cy="48.7" r="1.04" fill="#dff8ff" style="--td:3.30s;--to:-4.86s" opacity=".2"/><circle class="tw" cx="682.7" cy="650.8" r="1.45" fill="#dff8ff" style="--td:7.28s;--to:-3.23s" opacity=".2"/><circle class="tw" cx="976.5" cy="503.4" r="0.96" fill="#dff8ff" style="--td:7.39s;--to:-2.26s" opacity=".2"/><circle class="tw" cx="200.7" cy="61.8" r="1.09" fill="#dff8ff" style="--td:4.05s;--to:-5.60s" opacity=".2"/><circle class="tw" cx="939.6" cy="153.7" r="0.71" fill="#dff8ff" style="--td:5.47s;--to:-1.02s" opacity=".2"/><circle class="tw" cx="542.6" cy="545.2" r="0.87" fill="#dff8ff" style="--td:5.01s;--to:-5.41s" opacity=".2"/><circle class="tw" cx="446.0" cy="236.9" r="1.54" fill="#dff8ff" style="--td:6.70s;--to:-5.37s" opacity=".2"/><circle class="tw" cx="683.2" cy="282.7" r="1.33" fill="#dff8ff" style="--td:6.77s;--to:-3.84s" opacity=".2"/><circle class="tw" cx="244.7" cy="205.7" r="1.03" fill="#dff8ff" style="--td:6.52s;--to:-3.34s" opacity=".2"/><circle class="tw" cx="548.7" cy="554.2" r="0.71" fill="#dff8ff" style="--td:5.91s;--to:-2.00s" opacity=".2"/><circle class="tw" cx="557.9" cy="560.0" r="0.86" fill="#dff8ff" style="--td:7.29s;--to:-0.47s" opacity=".2"/><circle class="tw" cx="560.5" cy="367.4" r="0.85" fill="#dff8ff" style="--td:5.61s;--to:-2.82s" opacity=".2"/><circle class="tw" cx="450.8" cy="483.3" r="0.6" fill="#dff8ff" style="--td:4.82s;--to:-4.71s" opacity=".2"/><circle class="tw" cx="150.5" cy="581.0" r="0.81" fill="#dff8ff" style="--td:6.13s;--to:-1.04s" opacity=".2"/><circle class="tw" cx="450.5" cy="289.2" r="0.69" fill="#dff8ff" style="--td:6.21s;--to:-2.88s" opacity=".2"/><circle class="tw" cx="684.5" cy="365.7" r="1.18" fill="#dff8ff" style="--td:5.46s;--to:-1.79s" opacity=".2"/><circle class="tw" cx="889.2" cy="68.7" r="1.52" fill="#dff8ff" style="--td:6.91s;--to:-2.99s" opacity=".2"/><circle class="tw" cx="770.3" cy="453.7" r="1.24" fill="#dff8ff" style="--td:4.45s;--to:-1.92s" opacity=".2"/><circle class="tw" cx="353.0" cy="210.2" r="1.61" fill="#dff8ff" style="--td:4.67s;--to:-2.33s" opacity=".2"/><circle class="tw" cx="421.5" cy="547.6" r="1.1" fill="#dff8ff" style="--td:5.58s;--to:-1.53s" opacity=".2"/><circle class="tw" cx="283.4" cy="70.4" r="0.83" fill="#dff8ff" style="--td:4.33s;--to:-5.11s" opacity=".2"/><circle class="tw" cx="502.4" cy="84.4" r="1.09" fill="#dff8ff" style="--td:3.72s;--to:-3.40s" opacity=".2"/><circle class="tw" cx="443.5" cy="575.0" r="0.87" fill="#dff8ff" style="--td:6.86s;--to:-1.49s" opacity=".2"/><circle class="tw" cx="971.0" cy="428.0" r="0.64" fill="#dff8ff" style="--td:6.67s;--to:-1.65s" opacity=".2"/><circle class="tw" cx="365.6" cy="108.2" r="1.48" fill="#dff8ff" style="--td:3.59s;--to:-4.43s" opacity=".2"/><circle class="tw" cx="398.2" cy="457.7" r="0.91" fill="#dff8ff" style="--td:3.54s;--to:-5.49s" opacity=".2"/><circle class="tw" cx="651.0" cy="123.3" r="1.63" fill="#dff8ff" style="--td:7.12s;--to:-1.10s" opacity=".2"/><circle class="tw" cx="30.6" cy="412.8" r="0.75" fill="#dff8ff" style="--td:6.35s;--to:-2.81s" opacity=".2"/><circle class="tw" cx="704.0" cy="385.8" r="1.41" fill="#dff8ff" style="--td:6.73s;--to:-3.62s" opacity=".2"/><circle class="tw" cx="589.2" cy="226.4" r="0.74" fill="#dff8ff" style="--td:3.60s;--to:-5.14s" opacity=".2"/><circle class="tw" cx="213.1" cy="291.8" r="0.93" fill="#dff8ff" style="--td:5.86s;--to:-3.20s" opacity=".2"/><circle class="tw" cx="850.4" cy="298.0" r="0.98" fill="#dff8ff" style="--td:6.00s;--to:-4.47s" opacity=".2"/><circle class="tw" cx="915.3" cy="216.6" r="1.53" fill="#dff8ff" style="--td:7.42s;--to:-5.89s" opacity=".2"/></g>
+  <g id="bokeh"><circle class="bk" cx="129.2" cy="258.5" r="6.3" fill="#22d3ee" opacity="0.17" filter="url(#blur6)" style="--fd:9.5s;animation-delay:-1.7s"/><circle class="bk" cx="650.8" cy="110.0" r="3.9" fill="#3b82f6" opacity="0.09" filter="url(#blur6)" style="--fd:9.2s;animation-delay:-3.4s"/><circle class="bk" cx="822.9" cy="400.7" r="4.4" fill="#22d3ee" opacity="0.25" filter="url(#blur6)" style="--fd:7.2s;animation-delay:-2.4s"/><circle class="bk" cx="818.5" cy="271.2" r="4.1" fill="#3b82f6" opacity="0.25" filter="url(#blur6)" style="--fd:10.8s;animation-delay:-5.0s"/><circle class="bk" cx="427.6" cy="413.6" r="7.1" fill="#22d3ee" opacity="0.2" filter="url(#blur6)" style="--fd:10.0s;animation-delay:-0.5s"/><circle class="bk" cx="840.2" cy="266.2" r="4.2" fill="#22d3ee" opacity="0.21" filter="url(#blur6)" style="--fd:9.9s;animation-delay:-2.8s"/><circle class="bk" cx="943.0" cy="456.8" r="7.4" fill="#3b82f6" opacity="0.21" filter="url(#blur6)" style="--fd:8.0s;animation-delay:-7.9s"/><circle class="bk" cx="751.2" cy="551.9" r="4.7" fill="#22d3ee" opacity="0.25" filter="url(#blur6)" style="--fd:10.0s;animation-delay:-5.5s"/><circle class="bk" cx="979.0" cy="543.1" r="2.8" fill="#22d3ee" opacity="0.22" filter="url(#blur6)" style="--fd:11.2s;animation-delay:-4.3s"/><circle class="bk" cx="197.3" cy="236.1" r="7.4" fill="#3b82f6" opacity="0.21" filter="url(#blur6)" style="--fd:10.0s;animation-delay:-7.3s"/><circle class="bk" cx="937.6" cy="368.5" r="4.0" fill="#a5f3fc" opacity="0.08" filter="url(#blur6)" style="--fd:12.5s;animation-delay:-4.6s"/><circle class="bk" cx="901.2" cy="104.1" r="5.9" fill="#22d3ee" opacity="0.2" filter="url(#blur6)" style="--fd:7.8s;animation-delay:-7.4s"/><circle class="bk" cx="969.6" cy="75.3" r="6.6" fill="#22d3ee" opacity="0.23" filter="url(#blur6)" style="--fd:13.7s;animation-delay:-0.3s"/><circle class="bk" cx="476.9" cy="636.8" r="2.4" fill="#3b82f6" opacity="0.13" filter="url(#blur6)" style="--fd:11.0s;animation-delay:-7.9s"/><circle class="bk" cx="646.7" cy="595.4" r="3.2" fill="#a5f3fc" opacity="0.2" filter="url(#blur6)" style="--fd:11.7s;animation-delay:-5.3s"/><circle class="bk" cx="131.7" cy="568.1" r="4.8" fill="#a5f3fc" opacity="0.2" filter="url(#blur6)" style="--fd:8.0s;animation-delay:-7.8s"/><circle class="bk" cx="0.0" cy="550.5" r="6.2" fill="#a5f3fc" opacity="0.22" filter="url(#blur6)" style="--fd:9.9s;animation-delay:-0.4s"/><circle class="bk" cx="17.9" cy="99.0" r="2.3" fill="#a5f3fc" opacity="0.19" filter="url(#blur6)" style="--fd:10.6s;animation-delay:-7.2s"/></g>
+</defs>
+  <style>
+  .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.7s cubic-bezier(.3,.7,.2,1) .35s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .dot{opacity:0;animation:dotIn .35s ease-out both}
+  @keyframes dotIn{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+  .tile{opacity:0;animation:tileIn .55s ease-out both}
+  @keyframes tileIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+<g clip-path="url(#cardclip)">
+  <rect x="0" y="0" width="1000" height="680" rx="26" fill="url(#bg)"/>
+<g clip-path="url(#cardclip)">
+  <g class="aur"><ellipse cx="160" cy="170" rx="270" ry="245" fill="url(#aurBlue)" filter="url(#blur30)"/></g>
+  <g class="aur aurB"><ellipse cx="820" cy="122" rx="220" ry="231" fill="url(#aurCyan)" filter="url(#blur30)"/></g>
+  <g class="aur aurC"><ellipse cx="620" cy="612" rx="340" ry="231" fill="url(#aurBlue)" filter="url(#blur30)" opacity=".55"/></g>
+  <g class="aur aurB" style="animation-duration:28s"><ellipse cx="950" cy="490" rx="180" ry="163" fill="url(#aurIce)" filter="url(#blur30)"/></g>
+  <rect x="0" y="0" width="1000" height="680" fill="url(#dotgrid)" mask="url(#gridmask)" opacity=".62"/>
+  <use href="#bokeh"/>
+</g>
+<rect x=".7" y=".7" width="998.6" height="678.6" rx="26" fill="none" stroke="#22d3ee" stroke-opacity=".18"/>
+  <use href="#stars"/>
+  
+  <g class="tile" data-stat="Stars earned" data-value="2" style="animation-delay:0.00s">
+    <rect x="32" y="32" width="176" height="96" rx="16" fill="#071a2b" fill-opacity=".78"
+          stroke="#22d3ee" stroke-opacity=".16"/>
+    <g transform="translate(49,50)"><path d="M9 0l2.6 5.4 5.9.8-4.3 4.1 1 5.9L9 13.4 3.8 16.2l1-5.9L.5 6.2l5.9-.8z" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></g>
+    <text x="76" y="63" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" letter-spacing="1.1"
+          fill="#6f9cae">STARS EARNED</text>
+    <text x="49" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700"
+          fill="url(#textGrad)">2</text>
+    <circle cx="192" cy="50" r="2" fill="#22d3ee" opacity=".55"/>
+  </g>
+  <g class="tile" data-stat="Forks" data-value="0" style="animation-delay:0.07s">
+    <rect x="222" y="32" width="176" height="96" rx="16" fill="#071a2b" fill-opacity=".78"
+          stroke="#22d3ee" stroke-opacity=".16"/>
+    <g transform="translate(239,50)"><path d="M3 1a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm12 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 5v2c0 2 2 3 6 3s6-1 6-3V5M9 10v2" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></g>
+    <text x="266" y="63" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" letter-spacing="1.1"
+          fill="#6f9cae">FORKS</text>
+    <text x="239" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700"
+          fill="url(#textGrad)">0</text>
+    <circle cx="382" cy="50" r="2" fill="#22d3ee" opacity=".55"/>
+  </g>
+  <g class="tile" data-stat="Followers" data-value="0" style="animation-delay:0.14s">
+    <rect x="412" y="32" width="176" height="96" rx="16" fill="#071a2b" fill-opacity=".78"
+          stroke="#22d3ee" stroke-opacity=".16"/>
+    <g transform="translate(429,50)"><path d="M3 6a3 3 0 1 0 6 0 3 3 0 0 0-6 0zM1 17c0-4 2-6 5-6s5 2 5 6M12 5a3 3 0 1 0 6 0 3 3 0 0 0-6 0zM11 17c0-4 2-6 5-6 2.6 0 4.4 1.6 4.9 4.5" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></g>
+    <text x="456" y="63" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" letter-spacing="1.1"
+          fill="#6f9cae">FOLLOWERS</text>
+    <text x="429" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700"
+          fill="url(#textGrad)">0</text>
+    <circle cx="572" cy="50" r="2" fill="#22d3ee" opacity=".55"/>
+  </g>
+  <g class="tile" data-stat="Contributions · 1y" data-value="7" style="animation-delay:0.21s">
+    <rect x="602" y="32" width="176" height="96" rx="16" fill="#071a2b" fill-opacity=".78"
+          stroke="#22d3ee" stroke-opacity=".16"/>
+    <g transform="translate(619,50)"><path d="M1 13h4l3-9 4 13 3-8h2" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></g>
+    <text x="646" y="63" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" letter-spacing="1.1"
+          fill="#6f9cae">CONTRIBUTIONS · 1Y</text>
+    <text x="619" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700"
+          fill="url(#textGrad)">7</text>
+    <circle cx="762" cy="50" r="2" fill="#22d3ee" opacity=".55"/>
+  </g>
+  <g class="tile" data-stat="Public repos" data-value="5" style="animation-delay:0.28s">
+    <rect x="792" y="32" width="176" height="96" rx="16" fill="#071a2b" fill-opacity=".78"
+          stroke="#22d3ee" stroke-opacity=".16"/>
+    <g transform="translate(809,50)"><path d="M2 2h6v15H2zM10 2h6v15h-6zM2 6h6M10 6h6" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/></g>
+    <text x="836" y="63" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" letter-spacing="1.1"
+          fill="#6f9cae">PUBLIC REPOS</text>
+    <text x="809" y="108" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700"
+          fill="url(#textGrad)">5</text>
+    <circle cx="952" cy="50" r="2" fill="#22d3ee" opacity=".55"/>
+  </g>
+  <g data-chart="daily" data-values="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0">
+  <rect x="32" y="150" width="458" height="272" rx="18" fill="#061626" fill-opacity=".72"
+        stroke="#22d3ee" stroke-opacity=".14"/>
+  <text x="50" y="177" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700"
+        letter-spacing="1.1" fill="#bdeff9">DAILY CONTRIBUTIONS</text>
+  <text x="50" y="194" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#5f8fa3">Public contributions · last 30 days</text>
+  <line x1="80" y1="222.0" x2="472" y2="222.0" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="225.0" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">1</text><line x1="80" y1="269.3" x2="472" y2="269.3" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="272.3" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0.67</text><line x1="80" y1="316.7" x2="472" y2="316.7" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="319.7" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0.33</text><line x1="80" y1="364.0" x2="472" y2="364.0" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="367.0" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0</text>
+  <path d="M80.0 364.0 L93.5 364.0 L107.0 364.0 L120.6 364.0 L134.1 364.0 L147.6 364.0 L161.1 364.0 L174.6 364.0 L188.1 364.0 L201.7 364.0 L215.2 364.0 L228.7 364.0 L242.2 364.0 L255.7 364.0 L269.2 364.0 L282.8 364.0 L296.3 364.0 L309.8 364.0 L323.3 364.0 L336.8 364.0 L350.3 364.0 L363.9 364.0 L377.4 364.0 L390.9 364.0 L404.4 364.0 L417.9 364.0 L431.4 364.0 L445.0 364.0 L458.5 364.0 L472.0 364.0 L472.0 364.0 L80.0 364.0 Z" fill="#56B4E9" opacity=".1"/>
+  <path d="M80.0 364.0 L93.5 364.0 L107.0 364.0 L120.6 364.0 L134.1 364.0 L147.6 364.0 L161.1 364.0 L174.6 364.0 L188.1 364.0 L201.7 364.0 L215.2 364.0 L228.7 364.0 L242.2 364.0 L255.7 364.0 L269.2 364.0 L282.8 364.0 L296.3 364.0 L309.8 364.0 L323.3 364.0 L336.8 364.0 L350.3 364.0 L363.9 364.0 L377.4 364.0 L390.9 364.0 L404.4 364.0 L417.9 364.0 L431.4 364.0 L445.0 364.0 L458.5 364.0 L472.0 364.0" fill="none" stroke="#56B4E9" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" class="draw" style="--len:392px"/>
+  
+  <text x="80.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 7</text><text x="282.8" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 22</text><text x="472.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Dec 6</text>
+  <text x="472" y="408" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
+        fill="#7faece">A quiet month — no public contributions in this window</text>
+  <text x="472" y="177" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10"
+        fill="#56B4E9" font-weight="600">0 total</text>
+</g>
+  <g data-chart="forks" data-values="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0">
+  <rect x="510" y="150" width="458" height="272" rx="18" fill="#061626" fill-opacity=".72"
+        stroke="#22d3ee" stroke-opacity=".14"/>
+  <text x="528" y="177" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700"
+        letter-spacing="1.1" fill="#bdeff9">CUMULATIVE FORKS</text>
+  <text x="528" y="194" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#5f8fa3">Forks across public repositories · last 30 days</text>
+  <line x1="558" y1="222.0" x2="950" y2="222.0" stroke="#7dd3fc" stroke-opacity=".09"/><text x="550" y="225.0" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">1</text><line x1="558" y1="269.3" x2="950" y2="269.3" stroke="#7dd3fc" stroke-opacity=".09"/><text x="550" y="272.3" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0.67</text><line x1="558" y1="316.7" x2="950" y2="316.7" stroke="#7dd3fc" stroke-opacity=".09"/><text x="550" y="319.7" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0.33</text><line x1="558" y1="364.0" x2="950" y2="364.0" stroke="#7dd3fc" stroke-opacity=".09"/><text x="550" y="367.0" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0</text>
+  <path d="M558.0 364.0 L571.5 364.0 L585.0 364.0 L598.6 364.0 L612.1 364.0 L625.6 364.0 L639.1 364.0 L652.6 364.0 L666.1 364.0 L679.7 364.0 L693.2 364.0 L706.7 364.0 L720.2 364.0 L733.7 364.0 L747.2 364.0 L760.8 364.0 L774.3 364.0 L787.8 364.0 L801.3 364.0 L814.8 364.0 L828.3 364.0 L841.9 364.0 L855.4 364.0 L868.9 364.0 L882.4 364.0 L895.9 364.0 L909.4 364.0 L923.0 364.0 L936.5 364.0 L950.0 364.0 L950.0 364.0 L558.0 364.0 Z" fill="#009E73" opacity=".1"/>
+  <path d="M558.0 364.0 L571.5 364.0 L585.0 364.0 L598.6 364.0 L612.1 364.0 L625.6 364.0 L639.1 364.0 L652.6 364.0 L666.1 364.0 L679.7 364.0 L693.2 364.0 L706.7 364.0 L720.2 364.0 L733.7 364.0 L747.2 364.0 L760.8 364.0 L774.3 364.0 L787.8 364.0 L801.3 364.0 L814.8 364.0 L828.3 364.0 L841.9 364.0 L855.4 364.0 L868.9 364.0 L882.4 364.0 L895.9 364.0 L909.4 364.0 L923.0 364.0 L936.5 364.0 L950.0 364.0" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" class="draw" style="--len:392px"/>
+  
+  <text x="558.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 7</text><text x="760.8" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 22</text><text x="950.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Dec 6</text>
+  <text x="950" y="408" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
+        fill="#7faece">No forks yet — the flat line is the real data</text>
+  <text x="950" y="177" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10"
+        fill="#009E73" font-weight="600">0 total</text>
+</g>
+  <g data-donut="languages" data-slices="HTML:34315|JavaScript:18207|Other:8301">
+  <rect x="32" y="442" width="458" height="196" rx="18" fill="#061626" fill-opacity=".72"
+        stroke="#22d3ee" stroke-opacity=".14"/>
+  <text x="50" y="469" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700"
+        letter-spacing="1.1" fill="#bdeff9">LANGUAGES BY BYTES</text>
+  <circle cx="114" cy="550" r="50" fill="none" stroke="#0f3a50" stroke-width="17"/>
+  <circle cx="114" cy="550" r="50" fill="none" stroke="#56B4E9" stroke-width="17" stroke-dasharray="177.24 136.92" stroke-dashoffset="-0.00" transform="rotate(-90 114 550)" stroke-linecap="butt"/><circle cx="114" cy="550" r="50" fill="none" stroke="#E69F00" stroke-width="17" stroke-dasharray="94.04 220.12" stroke-dashoffset="-177.24" transform="rotate(-90 114 550)" stroke-linecap="butt"/><circle cx="114" cy="550" r="50" fill="none" stroke="#009E73" stroke-width="17" stroke-dasharray="42.88 271.28" stroke-dashoffset="-271.28" transform="rotate(-90 114 550)" stroke-linecap="butt"/>
+  <text x="114" y="552" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700"
+        fill="#e8fbff">60,823</text>
+  <text x="114" y="567" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8"
+        letter-spacing="1" fill="#6f9cae">BYTES</text>
+  <circle cx="200" cy="554.0" r="3.4" fill="#56B4E9"/><text x="210" y="557.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">HTML · 34,315 B</text><text x="468" y="557.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#56B4E9">56%</text><circle cx="200" cy="579.0" r="3.4" fill="#E69F00"/><text x="210" y="582.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">JavaScript · 18,207 B</text><text x="468" y="582.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E69F00">30%</text><circle cx="200" cy="604.0" r="3.4" fill="#009E73"/><text x="210" y="607.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">Other (CSS, Solidity) · 8,301 B</text><text x="468" y="607.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#009E73">14%</text>
+  <text x="468" y="624" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
+        fill="#5f8fa3">All public, non-fork repositories</text>
+</g>
+  <g data-donut="stars" data-slices="tic-tac-toe:1|coffeeshop-website:1">
+  <rect x="510" y="442" width="458" height="196" rx="18" fill="#061626" fill-opacity=".72"
+        stroke="#22d3ee" stroke-opacity=".14"/>
+  <text x="528" y="469" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700"
+        letter-spacing="1.1" fill="#bdeff9">STARS BY REPOSITORY</text>
+  <circle cx="592" cy="550" r="50" fill="none" stroke="#0f3a50" stroke-width="17"/>
+  <circle cx="592" cy="550" r="50" fill="none" stroke="#56B4E9" stroke-width="17" stroke-dasharray="157.08 157.08" stroke-dashoffset="-0.00" transform="rotate(-90 592 550)" stroke-linecap="butt"/><circle cx="592" cy="550" r="50" fill="none" stroke="#E69F00" stroke-width="17" stroke-dasharray="157.08 157.08" stroke-dashoffset="-157.08" transform="rotate(-90 592 550)" stroke-linecap="butt"/>
+  <text x="592" y="552" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700"
+        fill="#e8fbff">2</text>
+  <text x="592" y="567" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8"
+        letter-spacing="1" fill="#6f9cae">STARS</text>
+  <circle cx="678" cy="554.0" r="3.4" fill="#56B4E9"/><text x="688" y="557.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">tic-tac-toe</text><text x="946" y="557.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#56B4E9">50%</text><circle cx="678" cy="579.0" r="3.4" fill="#E69F00"/><text x="688" y="582.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">coffeeshop-website</text><text x="946" y="582.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E69F00">50%</text>
+  <text x="946" y="624" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
+        fill="#5f8fa3">Most-starred public repositories</text>
+</g>
+  <text x="32" y="666" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">
+    Live GitHub data · refreshed Dec 06, 2026
+  </text>
+  <text x="968" y="666" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">
+    GitHub public REST + contribution calendar
+  </text>
+</g>
+</svg>
