@@ -49,6 +49,10 @@ are intentionally ignored by git.
 - The stats show the **real** values returned by GitHub. At the time of this
   snapshot the last 30 days contain no public contributions or forks, so those
   charts are flat and labelled honestly.
+- The profile repository itself (`Nari053/Nari053`) is excluded from the
+  selected-work cards, star chart and language chart, so its generator code
+  does not masquerade as project work. The PUBLIC REPOS tile still shows the
+  API's real public-repository count.
 - Repository one-line descriptions come from the repository API. When a
   repository has no description, the build reads its README/package files and
   writes a single-line summary, stored as `display_description` in the data

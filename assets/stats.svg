@@ -171,20 +171,20 @@
   <text x="950" y="177" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10"
         fill="#009E73" font-weight="600">0 total</text>
 </g>
-  <g data-donut="languages" data-slices="Python:98022|HTML:38181|Other:28077">
+  <g data-donut="languages" data-slices="HTML:38181|JavaScript:18716|Other:9361">
   <rect x="32" y="442" width="458" height="196" rx="18" fill="#061626" fill-opacity=".72"
         stroke="#22d3ee" stroke-opacity=".14"/>
   <text x="50" y="469" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700"
         letter-spacing="1.1" fill="#bdeff9">LANGUAGES BY BYTES</text>
   <circle cx="114" cy="550" r="50" fill="none" stroke="#0f3a50" stroke-width="17"/>
-  <circle cx="114" cy="550" r="50" fill="none" stroke="#56B4E9" stroke-width="17" stroke-dasharray="187.45 126.71" stroke-dashoffset="-0.00" transform="rotate(-90 114 550)" stroke-linecap="butt"/><circle cx="114" cy="550" r="50" fill="none" stroke="#E69F00" stroke-width="17" stroke-dasharray="73.02 241.14" stroke-dashoffset="-187.45" transform="rotate(-90 114 550)" stroke-linecap="butt"/><circle cx="114" cy="550" r="50" fill="none" stroke="#009E73" stroke-width="17" stroke-dasharray="53.69 260.47" stroke-dashoffset="-260.47" transform="rotate(-90 114 550)" stroke-linecap="butt"/>
+  <circle cx="114" cy="550" r="50" fill="none" stroke="#56B4E9" stroke-width="17" stroke-dasharray="181.03 133.13" stroke-dashoffset="-0.00" transform="rotate(-90 114 550)" stroke-linecap="butt"/><circle cx="114" cy="550" r="50" fill="none" stroke="#E69F00" stroke-width="17" stroke-dasharray="88.74 225.42" stroke-dashoffset="-181.03" transform="rotate(-90 114 550)" stroke-linecap="butt"/><circle cx="114" cy="550" r="50" fill="none" stroke="#009E73" stroke-width="17" stroke-dasharray="44.38 269.77" stroke-dashoffset="-269.77" transform="rotate(-90 114 550)" stroke-linecap="butt"/>
   <text x="114" y="552" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700"
-        fill="#e8fbff">164,280</text>
+        fill="#e8fbff">66,258</text>
   <text x="114" y="567" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8"
         letter-spacing="1" fill="#6f9cae">BYTES</text>
-  <circle cx="200" cy="554.0" r="3.4" fill="#56B4E9"/><text x="210" y="557.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">Python · 98,022 B</text><text x="468" y="557.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#56B4E9">60%</text><circle cx="200" cy="579.0" r="3.4" fill="#E69F00"/><text x="210" y="582.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">HTML · 38,181 B</text><text x="468" y="582.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E69F00">23%</text><circle cx="200" cy="604.0" r="3.4" fill="#009E73"/><text x="210" y="607.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">Other (JavaScript, CSS, Solidity) · 28,077 B</text><text x="468" y="607.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#009E73">17%</text>
+  <circle cx="200" cy="554.0" r="3.4" fill="#56B4E9"/><text x="210" y="557.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">HTML · 38,181 B</text><text x="468" y="557.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#56B4E9">58%</text><circle cx="200" cy="579.0" r="3.4" fill="#E69F00"/><text x="210" y="582.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">JavaScript · 18,716 B</text><text x="468" y="582.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#E69F00">28%</text><circle cx="200" cy="604.0" r="3.4" fill="#009E73"/><text x="210" y="607.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#c9ecf6">Other (CSS, Solidity) · 9,361 B</text><text x="468" y="607.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#009E73">14%</text>
   <text x="468" y="624" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
-        fill="#5f8fa3">All public, non-fork repositories</text>
+        fill="#5f8fa3">Public, non-fork repositories except this one</text>
 </g>
   <g data-donut="stars" data-slices="tic-tac-toe:1|coffeeshop-website:1">
   <rect x="510" y="442" width="458" height="196" rx="18" fill="#061626" fill-opacity=".72"
@@ -205,7 +205,7 @@
     Live GitHub data · refreshed Dec 06, 2026
   </text>
   <text x="968" y="666" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">
-    GitHub GraphQL
+    GitHub public REST + contribution calendar
   </text>
 </g>
 </svg>

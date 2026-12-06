@@ -442,15 +442,51 @@ def fetch_github() -> dict:
     return data
 
 
+def normalize_data(data: dict) -> dict:
+    """Keep the profile repository itself out of the work and language stats."""
+    login = (data.get("user") or {}).get("login") or PROFILE["username"]
+    profile_repo = f"{login}/{login}".lower()
+    repos = [r for r in (data.get("repos") or [])
+             if (r.get("full_name") or "").lower() != profile_repo]
+    data["repos"] = repos
+    ordered = sorted(repos, key=lambda r: (
+        -int(r.get("stargazers_count", 0)),
+        -datetime.strptime(r["updated_at"], "%Y-%m-%dT%H:%M:%SZ").timestamp(),
+        r["name"].lower()))
+    data["top_repos"] = ordered[:4]
+
+    languages: dict[str, int] = {}
+    for r in repos:
+        for lang, n in (r.get("languages") or {}).items():
+            languages[lang] = languages.get(lang, 0) + int(n)
+    if languages:
+        total_lang = sum(languages.values()) or 1
+        data["languages"] = [{"name": k, "bytes": v, "pct": v / total_lang * 100}
+                             for k, v in sorted(languages.items(), key=lambda kv: -kv[1])]
+    data["stars_by_repo"] = [{"name": r["name"], "stars": int(r.get("stargazers_count", 0)),
+                              "url": r["html_url"]} for r in repos]
+
+    tiles = data.setdefault("tiles", {})
+    tiles["stars"] = sum(int(r.get("stargazers_count", 0)) for r in repos)
+    tiles["repos"] = int((data.get("user") or {}).get("public_repos") or len(repos))
+    tiles["forks"] = sum(int(r.get("forks_count", 0)) for r in repos)
+    if data.get("forks"):
+        data["forks"]["total"] = tiles["forks"]
+    return data
+
+
 def load_data() -> dict:
     try:
-        return fetch_github()
+        data = fetch_github()
     except Exception as exc:
         print(f"WARNING: live GitHub fetch failed: {exc}")
-        if CACHE.exists():
-            print("Using the last cached real data.")
-            return json.loads(CACHE.read_text(encoding="utf-8"))
-        raise
+        if not CACHE.exists():
+            raise
+        print("Using the last cached real data.")
+        data = json.loads(CACHE.read_text(encoding="utf-8"))
+    data = normalize_data(data)
+    CACHE.write_text(json.dumps(data, indent=2), encoding="utf-8")
+    return data
 
 
 # ---------------------------------------------------------------------------
@@ -1399,7 +1435,7 @@ def render_stats(data: dict) -> str:
              values=cvals, dates=clabels, color=CHART[2], empty_note=forks_note,
              value_label=f"{fmt(data['forks']['total'])} total")}
   {donut_svg(32, 442, 458, 196, key="languages", title="LANGUAGES BY BYTES", rows=lang_slices,
-             center_top=fmt(total_bytes), center_sub="BYTES", note="All public, non-fork repositories")}
+             center_top=fmt(total_bytes), center_sub="BYTES", note="Public, non-fork repositories except this one")}
   {donut_svg(510, 442, 458, 196, key="stars", title="STARS BY REPOSITORY", rows=star_rows,
              center_top=str(tiles["stars"]), center_sub="STARS", note="Most-starred public repositories")}
   <text x="32" y="666" font-family="{FONT_STACK}" font-size="8.5" fill="#5f8fa3">

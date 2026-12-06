@@ -165,6 +165,13 @@ def verify_data(roots: dict[str, ET.Element], data: dict) -> None:
           f"about: repositories are not most-starred first: {stars_order}")
     check(all(not r.get("fork") for r in data["top_repos"]),
           "about: a forked repository is in the card list")
+    profile_repo = f"{data['user']['login']}/{data['user']['login']}".lower()
+    check(all((r.get("full_name") or "").lower() != profile_repo for r in data["top_repos"]),
+          "about: the profile repository is in the selected work")
+    check(all((r.get("full_name") or "").lower() != profile_repo for r in data["repos"]),
+          "stats: the profile repository is included in repository stats")
+    check(data["tiles"]["repos"] == data["user"]["public_repos"],
+          "stats: PUBLIC REPOS tile does not match the API total")
     about_images = [i for i in about.iter(NS + "image")
                     if (i.get("href") or "").startswith("data:image/webp;base64,")]
     check(bool(about_images), "about: headshot WebP is not embedded")
