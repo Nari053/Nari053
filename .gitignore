@@ -4,5 +4,5 @@ __pycache__/
 screenshots/
 tests/
 data/models/
-data/intro_dots.json
-data/portrait.json
+me.jpg
+me.*.jpg

@@ -3,8 +3,9 @@
 Build Narendra Kotti's animated GitHub profile README.
 
 Run:  python build.py
-Everything below is regenerated from me.jpg, the public GitHub API and the
-public contribution calendar.  No external assets are referenced by the SVGs.
+Everything below is regenerated from the dot assets (or me.jpg, when present),
+the public GitHub API and the public contribution calendar. No external assets
+are referenced by the SVGs.
 """
 from __future__ import annotations
 
@@ -722,7 +723,33 @@ def render_dot_portrait(rgb: np.ndarray, alpha: np.ndarray, out_h: int,
     return out, dots, (W, H)
 
 
+def cached_photo_assets() -> dict:
+    """Reuse the committed dot artwork when the private source photo is absent."""
+    needed = [ASSETS / "portrait.webp", ASSETS / "face.webp",
+              DATA_DIR / "portrait.json", DATA_DIR / "intro_dots.json"]
+    missing = [str(p.relative_to(ROOT)) for p in needed if not p.exists()]
+    if missing:
+        raise FileNotFoundError(
+            "me.jpg is private and not in the repo; cached portrait assets are incomplete: "
+            + ", ".join(missing))
+    portrait_bytes = (ASSETS / "portrait.webp").read_bytes()
+    face_bytes = (ASSETS / "face.webp").read_bytes()
+    cache = json.loads((DATA_DIR / "portrait.json").read_text(encoding="utf-8"))
+    intro = json.loads((DATA_DIR / "intro_dots.json").read_text(encoding="utf-8"))
+    print("me.jpg not present; reusing the committed dot portrait, headshot and intro dots.")
+    return {
+        "portrait_w": cache["portrait_w"],
+        "portrait_h": cache["portrait_h"],
+        "portrait_b64": base64.b64encode(portrait_bytes).decode("ascii"),
+        "face_b64": base64.b64encode(face_bytes).decode("ascii"),
+        "intro": intro,
+        "intro_count": len(intro),
+    }
+
+
 def make_assets() -> dict:
+    if not ME.exists():
+        return cached_photo_assets()
     print("Cutting out the portrait and building dots ...")
     rgb, alpha = cut_subject()
     sx, sy, ex, ey = subject_box(alpha)
