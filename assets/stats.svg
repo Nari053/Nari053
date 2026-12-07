@@ -137,18 +137,18 @@
           fill="url(#textGrad)">6</text>
     <circle cx="952" cy="50" r="2" fill="#22d3ee" opacity=".55"/>
   </g>
-  <g data-chart="daily" data-values="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5">
+  <g data-chart="daily" data-values="0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0">
   <rect x="32" y="150" width="458" height="272" rx="18" fill="#061626" fill-opacity=".72"
         stroke="#22d3ee" stroke-opacity=".14"/>
   <text x="50" y="177" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700"
         letter-spacing="1.1" fill="#bdeff9">DAILY CONTRIBUTIONS</text>
   <text x="50" y="194" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#5f8fa3">Public contributions · last 30 days</text>
   <line x1="80" y1="222.0" x2="472" y2="222.0" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="225.0" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">5</text><line x1="80" y1="269.3" x2="472" y2="269.3" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="272.3" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">3.33</text><line x1="80" y1="316.7" x2="472" y2="316.7" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="319.7" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">1.67</text><line x1="80" y1="364.0" x2="472" y2="364.0" stroke="#7dd3fc" stroke-opacity=".09"/><text x="72" y="367.0" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">0</text>
-  <path d="M80.0 364.0 L93.5 364.0 L107.0 364.0 L120.6 364.0 L134.1 364.0 L147.6 364.0 L161.1 364.0 L174.6 364.0 L188.1 364.0 L201.7 364.0 L215.2 364.0 L228.7 364.0 L242.2 364.0 L255.7 364.0 L269.2 364.0 L282.8 364.0 L296.3 364.0 L309.8 364.0 L323.3 364.0 L336.8 364.0 L350.3 364.0 L363.9 364.0 L377.4 364.0 L390.9 364.0 L404.4 364.0 L417.9 364.0 L431.4 364.0 L445.0 364.0 L458.5 364.0 L472.0 222.0 L472.0 364.0 L80.0 364.0 Z" fill="#56B4E9" opacity=".1"/>
-  <path d="M80.0 364.0 L93.5 364.0 L107.0 364.0 L120.6 364.0 L134.1 364.0 L147.6 364.0 L161.1 364.0 L174.6 364.0 L188.1 364.0 L201.7 364.0 L215.2 364.0 L228.7 364.0 L242.2 364.0 L255.7 364.0 L269.2 364.0 L282.8 364.0 L296.3 364.0 L309.8 364.0 L323.3 364.0 L336.8 364.0 L350.3 364.0 L363.9 364.0 L377.4 364.0 L390.9 364.0 L404.4 364.0 L417.9 364.0 L431.4 364.0 L445.0 364.0 L458.5 364.0 L472.0 222.0" fill="none" stroke="#56B4E9" stroke-width="2" stroke-linecap="round"
-        stroke-linejoin="round" class="draw" style="--len:521px"/>
-  <circle class="dot" cx="472.0" cy="222.0" r="2.5" fill="#56B4E9" style="animation-delay:1.98s"/>
-  <text x="80.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 7</text><text x="282.8" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 22</text><text x="472.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Dec 6</text>
+  <path d="M80.0 364.0 L93.5 364.0 L107.0 364.0 L120.6 364.0 L134.1 364.0 L147.6 364.0 L161.1 364.0 L174.6 364.0 L188.1 364.0 L201.7 364.0 L215.2 364.0 L228.7 364.0 L242.2 364.0 L255.7 364.0 L269.2 364.0 L282.8 364.0 L296.3 364.0 L309.8 364.0 L323.3 364.0 L336.8 364.0 L350.3 364.0 L363.9 364.0 L377.4 364.0 L390.9 364.0 L404.4 364.0 L417.9 364.0 L431.4 364.0 L445.0 364.0 L458.5 222.0 L472.0 364.0 L472.0 364.0 L80.0 364.0 Z" fill="#56B4E9" opacity=".1"/>
+  <path d="M80.0 364.0 L93.5 364.0 L107.0 364.0 L120.6 364.0 L134.1 364.0 L147.6 364.0 L161.1 364.0 L174.6 364.0 L188.1 364.0 L201.7 364.0 L215.2 364.0 L228.7 364.0 L242.2 364.0 L255.7 364.0 L269.2 364.0 L282.8 364.0 L296.3 364.0 L309.8 364.0 L323.3 364.0 L336.8 364.0 L350.3 364.0 L363.9 364.0 L377.4 364.0 L390.9 364.0 L404.4 364.0 L417.9 364.0 L431.4 364.0 L445.0 364.0 L458.5 222.0 L472.0 364.0" fill="none" stroke="#56B4E9" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" class="draw" style="--len:650px"/>
+  <circle class="dot" cx="458.5" cy="222.0" r="2.5" fill="#56B4E9" style="animation-delay:1.96s"/>
+  <text x="80.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 8</text><text x="282.8" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 23</text><text x="472.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Dec 7</text>
   <text x="472" y="408" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
         fill="#7faece">5 public contributions in this window</text>
   <text x="472" y="177" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10"
@@ -165,7 +165,7 @@
   <path d="M558.0 364.0 L571.5 364.0 L585.0 364.0 L598.6 364.0 L612.1 364.0 L625.6 364.0 L639.1 364.0 L652.6 364.0 L666.1 364.0 L679.7 364.0 L693.2 364.0 L706.7 364.0 L720.2 364.0 L733.7 364.0 L747.2 364.0 L760.8 364.0 L774.3 364.0 L787.8 364.0 L801.3 364.0 L814.8 364.0 L828.3 364.0 L841.9 364.0 L855.4 364.0 L868.9 364.0 L882.4 364.0 L895.9 364.0 L909.4 364.0 L923.0 364.0 L936.5 364.0 L950.0 364.0" fill="none" stroke="#009E73" stroke-width="2" stroke-linecap="round"
         stroke-linejoin="round" class="draw" style="--len:392px"/>
   
-  <text x="558.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 7</text><text x="760.8" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 22</text><text x="950.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Dec 6</text>
+  <text x="558.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 8</text><text x="760.8" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Nov 23</text><text x="950.0" y="381.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">Dec 7</text>
   <text x="950" y="408" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5"
         fill="#7faece">No forks yet — the flat line is the real data</text>
   <text x="950" y="177" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10"
@@ -202,7 +202,7 @@
         fill="#5f8fa3">Most-starred public repositories</text>
 </g>
   <text x="32" y="666" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">
-    Live GitHub data · refreshed Dec 06, 2026
+    Live GitHub data · refreshed Dec 07, 2026
   </text>
   <text x="968" y="666" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#5f8fa3">
     GitHub GraphQL
